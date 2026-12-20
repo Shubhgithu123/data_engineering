@@ -160,7 +160,7 @@
 
 # looping statements 
 # print only even numbers
-a = [8,5,12,10,9]
+# a = [8,5,12,10,9]
 
 # for i in a :
 #     if(i % 2 == 0):
@@ -182,18 +182,102 @@ a = [8,5,12,10,9]
 # print(sum)
 
 # print biggest number
-max = 0
-for i in a :
-    curr = i
-    if(curr > max):
-        max = curr
+# max = 0
+# max = a[0]
+# for i in a :
+#     curr = i
+#     if(curr > max):
+#         max = curr
+ 
+# print(max)
+
+
+# considea a = [12,8,-5,-2,10] , now find smallest number 
+# a = [12,8,-5,-2,10] ;
+
+# smallest = a[0]
+
+# for i in a : 
+#     curr = i
+#     if(curr < smallest) :
+#         smallest = curr
+
+# print(smallest)
+
+
+# w.a.p to read 3 subject marks now check students is pass od fail
+# if pass then only calculate total avg and grade then print it
+# avd>=70 --> Grade A
+# avg b / w 60-70 --> Grade B
+# avg b/w 50-60 --> Grade C
+# otherwise --> Grade D
+
+# Otherwise print message called better luck next time
+# print('marks should be grater than 35 compulsary for each of the subject')
+# one = int(input("Enter your subject one : "))
+# two = int(input("Enter your subject two : "))
+# three = int(input("Enter your subject three : "))
+
+# if(one>=35 and two>=35 and three>=35):
+#     total = one+two+three
+#     avgmarks = (total) / 3
+#     grade = ''
+#     if(avgmarks > 70) :
+#         grade = 'A'
+#         print(f'Total Marks : {total} , Average of marks : {avgmarks} , Grade optained : {grade}')
+#     elif(avgmarks > 60 and avgmarks <=70) :
+#         grade = 'B'
+#         print(f'Total Marks : {total} , Average of marks : {avgmarks} , Grade optained : {grade}')
+#     elif(avgmarks >= 50 and avgmarks <=60) :
+#         grade = ''
+#         print(f'Total Marks : {total} , Average of marks : {avgmarks} , Grade optained : {grade}')
+#     else : 
+#         grade = 'D'
+#         print(f'Total Marks : {total} , Average of marks : {avgmarks} , Grade optained : {grade}')
+# else:
+#     print('Better luck next time')
 
 
 
+# range function range(start=0,stop,step=1)
+
+# for i in range(1,6,1):
+#     print(i)
 
 
+# n = int(input('Enter a number :'))
 
+# w.a.p to read n and print 1 to n numbers
+# for i in range(1,n+1,1):
+#     print(i,end='\t')
 
+# w.a.p to read n value then find sun of 1 to n numbers
+# sum = 0 
+# for i in range(1,n+1,1):
+#     sum = sum + i
 
+# print(sum)
 
+# w.a.p to read n value to print 1 to n and ount no. of even numbers
+
+n = int(input('Enter a number :'))
+
+count = 0
+for i in range(1,n+1):
+    if( i % 2 == 0):
+        count += 1
+
+print(f'count is :{count}')
+
+sumofeven = 0 
+sumofodd = 0
+
+for i in range(1,n+1):
+    if( i % 2 == 0):
+        sumofeven += i
+    else:
+        sumofodd += i
+
+print(f'sum of evens : {sumofeven}')
+print(f'sum of odds : {sumofodd}')
 
