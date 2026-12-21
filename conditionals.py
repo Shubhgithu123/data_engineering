@@ -317,18 +317,97 @@
 
 # w.a.p to read elements from user until they said stop then add only even numbers
 
-sum = 0 
-ch = 'y'
+# sum = 0 
+# ch = 'y'
 
-while ch == 'y' :
-    n = int(input('enter a number :'))
-    if(n % 2 == 0):
-        sum += n
-    ch = input('enter your choise (y/n):')
+# while ch == 'y' :
+#     n = int(input('enter a number :'))
+#     if(n % 2 == 0):
+#         sum += n
+#     ch = input('enter your choise (y/n):')
 
-print(sum)
-
-
+# print(sum)
 
 
 
+
+
+# project menu card
+
+# print('1.Idly - 40.0\n2.Dosa - 60.0\n3.Vada -100.0\n4.Puri -80.0')
+# ch = 'y'
+# cost = 0
+# billamt = 0
+# itemname = ''
+# cgst=2.5
+# sgst=2.5
+# cgstamt = 0
+# sgstamt = 0
+# finalbillamt = 0
+
+
+# while (ch == 'y'):
+#     itemch = int(input('Enter your item choise :'))
+#     if(itemch == 1):
+#         itemname = 'Idly'
+#         cost = 40.0
+#     elif(itemch == 2):
+#         itemname = 'Dosa'
+#         cost = 60.0
+#     elif(itemch == 3):
+#         itemname = 'Vada'
+#         cost = 100.0
+#     elif(itemch == 4):
+#         itemname = 'Puri'
+#         cost = 80.0
+#     else :
+#         print('Please enter valid choise')
+
+#     print(f'{itemname} cost is : {cost}')
+#     qty = int(input('Enter quantity:'))
+#     billamt = cost * qty
+#     print(f'Bill amount is : {billamt}')
+#     ch = input('Do you want to continue(y/n):')
+
+# print(billamt)
+
+#  billamt = cost * qty
+#     cgstamt = billamt * cgst /100
+#     sgstamt = billamt * sgstamt /100
+#     finalbillamt = billamt + cgstamt + sgstamt
+
+# control statements
+
+# passedhts = [1122,1169,1236,1237,1175,1139]
+# hallticket = int(input('enter your hall ticket number:'))
+# c = 0
+# for i in passedhts :
+#     if(hallticket == i):
+#         c=c+1
+#         break
+
+# if c == 0:
+#     print('failed')
+# else :
+#     print('Pass')    
+        
+# c =0
+# for i in passedhts :
+#     c= c+1
+#     if( i == hallticket):
+#         print('Pass')
+#         break
+# else :
+#     print('fail')
+
+# print(c)
+
+
+# w.a.p to print 1 to n numbers except 7 didvisibles
+
+n = int (input('Enter a number:'))
+
+for i in range(1,n+1):
+    if( i % 7 == 0):
+        continue
+    print(i,end='\t')
