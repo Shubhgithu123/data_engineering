@@ -260,24 +260,75 @@
 
 # w.a.p to read n value to print 1 to n and ount no. of even numbers
 
-n = int(input('Enter a number :'))
+# n = int(input('Enter a number :'))
 
-count = 0
-for i in range(1,n+1):
-    if( i % 2 == 0):
-        count += 1
+# count = 0
+# for i in range(1,n+1):
+#     if( i % 2 == 0):
+#         count += 1
 
-print(f'count is :{count}')
+# print(f'count is :{count}')
 
-sumofeven = 0 
-sumofodd = 0
+# sumofeven = 0 
+# sumofodd = 0
 
-for i in range(1,n+1):
-    if( i % 2 == 0):
-        sumofeven += i
-    else:
-        sumofodd += i
+# for i in range(1,n+1):
+#     if( i % 2 == 0):
+#         sumofeven += i
+#     else:
+#         sumofodd += i
 
-print(f'sum of evens : {sumofeven}')
-print(f'sum of odds : {sumofodd}')
+# print(f'sum of evens : {sumofeven}')
+# print(f'sum of odds : {sumofodd}')
+
+
+# w.a.p to read n value then print all divisors 
+
+# n = int(input('Enter a number : '))
+
+# for i in range(1,n+1) :
+#     if( n % i == 0) :
+#         print(i)
+
+# w.a.p to read n value then check given number is prime number or not
+
+# count = 0
+# for i  in  range(1,n+1) :
+#     if( n % i == 0):
+#         count += 1 
+#         print(i,end='\t')
+
+# if(count == 2):
+#     print(f"{n} is a prime number")
+# else : 
+#     print(f'{n} is not a prime number')
+
+
+# w.a.p to read elements from user until they said stop then find sum of all numbers
+
+# sum = 0
+# ch = 'y'
+
+# while ch == 'y' :
+#     n = int(input('enter a number :'))
+#     sum += n
+#     ch = input('Enter your choise (y/n):')
+# print(sum)
+
+# w.a.p to read elements from user until they said stop then add only even numbers
+
+sum = 0 
+ch = 'y'
+
+while ch == 'y' :
+    n = int(input('enter a number :'))
+    if(n % 2 == 0):
+        sum += n
+    ch = input('enter your choise (y/n):')
+
+print(sum)
+
+
+
+
 
